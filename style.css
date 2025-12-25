@@ -1,0 +1,75 @@
+body {
+        font-family: Arial, sans-serif;
+        background: #0c5196;
+        display: flex;
+        justify-content: center;
+        margin-top: 50px;
+        margin-top: 150px;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 2em;
+        color: #000;
+        font-weight: bold;
+      }
+
+      .todo-box {
+        background: white;
+        padding: 20px;
+        width: 300px;
+        border: 2px solid purple;
+        border-radius: 25px;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+        font-weight: bold;
+      }
+
+      button {
+        padding: 10px 10px;
+        margin-left: 2px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: b;
+      }
+
+      .add-btn {
+        width: 100%;
+        background-color: #4caf50;
+        color: white;
+        margin-bottom: 10px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      li {
+        background: #f1f1f1;
+        padding: 8px;
+        margin-bottom: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 4px;
+        border: 2px solid red;
+      }
+
+      .edit-btn {
+        background-color: #2196f3;
+        color: white;
+      }
+
+      .delete-btn {
+        background-color: #f44336;
+        color: white;
+      }
